@@ -1,11 +1,12 @@
 {
-  "name": "IKIGAI Vocabulary 2.0",
+  "name": "IKIGAI Vocabulary 3.0",
   "short_name": "IKIGAI Từ vựng",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#fffaf0",
-  "theme_color": "#237a51",
+  "theme_color": "#1f7a52",
+  "description": "Ứng dụng luyện từ vựng tiếng Nhật dành cho học viên IKIGAI.",
   "icons": [
     {
       "src": "assets/icon-192.png",
